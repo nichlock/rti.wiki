@@ -1,10 +1,10 @@
 ### Contents
 
-- [Purchasing](#Purchasing)
+- [Getting Parts](#Getting-Parts)
 - [Assembly](#Assembly)
 
 ---
 
-# Purchasing
+# Getting Parts
 
 # Assembly
