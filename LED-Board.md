@@ -1,7 +1,7 @@
 ### Contents
 
-- [Purchasing](Purchasing)
-- [Assembly](Assembly)
+- [Purchasing](#Purchasing)
+- [Assembly](#Assembly)
 
 ---
 
