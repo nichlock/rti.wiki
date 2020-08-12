@@ -123,9 +123,9 @@ Connect the wire down the column to every LED on that column. When done, let the
 
 The red wires and attached blue connectors in this image are essentially what you should be seeing:
 
-| ![Dome column connections](https://github.com/nichlock/rti/blob/master/images/dome/column-wiring.jpg) |
-| :--- |
-| The connections made on the dome. For now, focus on the red wires central in the image and the blue connectors. |
+| ![Dome column connections](https://github.com/nichlock/rti/blob/master/images/dome/column-wiring.jpg) | ![Wires going to the connector](https://github.com/nichlock/rti/blob/master/images/dome/wiring-connector.jpg) |
+| :--- | :--- |
+| The connections made on the dome. For now, focus on the red wires central in the image and the blue connectors. | The column wires going into the connector. |
 
 Crimp the wire and insert the pin into the connector. See [Building the Connectors](#building-the-connectors) below for more.
 
