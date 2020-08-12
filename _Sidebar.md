@@ -18,7 +18,7 @@
 
 [LED Circuit Board](LED-Board)
 
-[Dome Wiring](Dome-Connections)
+[Dome Connections](Dome-Connections)
 
 ## Program
 
