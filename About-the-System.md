@@ -13,7 +13,7 @@ In addition, we had to wire the dome for all 192 LEDs with wiring that was modif
 
 ### Driver Board
 
-(See [Schematic](hardware/arduino-sheild/MEGA_shield_SCHEMATIC.pdf), [further documentation](Main-Board))
+(See [Schematic](../blob/master/hardware/arduino-sheild/MEGA_shield_SCHEMATIC.pdf), [further documentation](Main-Board))
 
 Since not all LED colors will operate at similar amperages, we needed three constant-current drivers on one board. Beyond that, we wanted robust connectors that would handle the maximum voltages and currents our system might see, and isolated camera triggers. For all these needs, we created a custom driver board. This driver board was implemented as a shield for an Arduino Mega.
 
@@ -21,7 +21,7 @@ TODO: image
 
 ### LED Board
 
-(See [Schematic](../blob/master/hardware/led-board/LEDBoard_SCHEMATIC.pdf), [further documentation](docs/led-board.md))
+(See [Schematic](../blob/master/hardware/led-board/LEDBoard_SCHEMATIC.pdf), [further documentation](led-board))
 
 The three LEDs needed to be mounted on the dome on a board that would sink much of their heat. For this, I designed another circtuit board around the same size as the common [star shaped boards](https://www.adafruit.com/product/518), but capable of holding three LEDs in a common-anode configuration, just like 4-lead RGB LEDs. Electrically, this is very simple; the only challenges were in thermal considerations and creating a robust mounting and wiring design.
 
