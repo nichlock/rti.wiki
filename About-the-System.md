@@ -1,6 +1,7 @@
-# Our Work
+# System Overview
 
 Our device is comprised of three major parts: the dome's physical construction, the driver and LED boards, and the code/GUI.
+
 ## Construction
 The dome itself is (TODO)
 
@@ -38,7 +39,7 @@ For our wiring, we chose to create a typical 3-color LED array, common in electr
 
 (See [further documentation](docs/code.md))
 
-The code for this design was created with the goal of having an inuitive GUI for users who would be primarily non-technical. The capabilities of the code include:
+The code for this design was created with the goal of having an intuitive GUI for users who would be primarily non-technical. The capabilities of the code include:
 
 - A multi-page GUI
 - Running 'patterns' on the LEDs on the dome with these customizations:
