@@ -4,7 +4,7 @@
 
  [Reflectance Transformation Imaging](reflectance-transformation-imaging)
 
-[About the System](Our-Work)
+[About the System](About-the-System)
 
 # Build Details
 
