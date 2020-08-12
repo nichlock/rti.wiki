@@ -16,6 +16,8 @@
 
 [Main Circuit Board](Main-Board)
 
+[Display](display)
+
 [LED Circuit Board](LED-Board)
 
 [Dome Connections](Dome-Connections)
