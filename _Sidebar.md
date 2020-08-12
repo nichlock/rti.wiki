@@ -1,10 +1,10 @@
 # Overview
 
-### [Introduction](Introduction)
+ ### [Introduction](Introduction)
 
-[Reflectance Transformation Imaging](Reflectance Transformation Imaging)
+ [Reflectance Transformation Imaging](reflectance-transformation-imaging)
 
-[Our Work](Our Work)
+[Our Work](Our-Work)
 
 # Build Details
 
