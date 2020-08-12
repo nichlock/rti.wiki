@@ -27,3 +27,5 @@
 # Using the System
 
 [GUI Guide](gui-guide)
+
+# [Credits](credits)
