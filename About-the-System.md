@@ -31,13 +31,13 @@ These board were not designed for long-term use, and will get very hot after a l
 
 ### Wiring
 
-(See [Schematic](hardware/led-board/array-schematic.pdf), [further documentation](docs/led-array.md))
+(See [Schematic](../blob/master/hardware/led-board/array-schematic.pdf), [further documentation](dome-connections))
 
 For our wiring, we chose to create a typical 3-color LED array, common in electronics in the form of RGB arrays (LED displays typically use these). While there are other configurations with lesser hardware requirements, they get extremely complex in wiring and driving, making maintenance more difficult.
 
 ## Software and GUI
 
-(See [further documentation](docs/code.md))
+(See [further documentation](arduino-program))
 
 The code for this design was created with the goal of having an intuitive GUI for users who would be primarily non-technical. The capabilities of the code include:
 
