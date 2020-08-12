@@ -6,8 +6,8 @@
 - [The Process](#The-Process)
   - [1. Get Things Together](#1-Get-Things-Together)
   - [2. Solder Wires on LED Boards](#2-Solder-Wires-on-LED-Boards)
-  - [3. Measure Wires and Build Connectors](#3-Measure-Wires-and-Build-Connectors)
-  - [4. Install LED boards and Make Connections](#4-Install-LED-boards-and-Make-Connections)
+  - [3. Install LED Boards](#3-Install-LED-Boards)
+  - [4. Measure Wires and Build Connectors](#4-Measure-Wires-and-Build-Connectors)
 
 ---
 
@@ -41,6 +41,8 @@ When we plug that in our schematic we can't use three dimensions, so we flatten 
 ![An image of a three color matrix](https://github.com/nichlock/rti/blob/master/docs/matrix-three-color.JPG)
 
 # How to Wire the Dome Matrix
+
+TODO: variants based on LED choices (less/more wires)
 
 Given the above schematic, we now need to wire a circular dome. This brings us back to the common design of RTI domes - 8 rings of 8 LEDs lends itself well to the 8x8 matrix, so we can just essentially "wrap" our matrix around the dome.
 
@@ -88,15 +90,37 @@ Finally, this was our procedure for connecting the dome.
 
 Start with the dome with all holes drilled and wiring tubes installed. The LED boards should be assembled, but not yet installed on the dome. You'll want the [connectors for the dome wiring](#building-connectors) and the [splice connectors](#Splice-Connectors).
 
+TODO: more
+
 ## 2. Solder Wires on LED Boards
 
 Wires that connect to the LEDs through the tubes are all cut at the predetermined length and soldered on the LED boards. See more on the [LED board assembly](led-board#assembly) page.
 
-## 3. Measure Wires and Build Connectors
+TODO: more
 
-All row and column wires were labeled and measured against the dome. The wires all had to go to a central place on the dome, where we would connect them, so make sure to account for that in you measurement. While measuring and labeling, we also crimped the wires into the connectors to keep them organized.
+## 3. Install LED Boards
 
-## 4. Install LED boards and Make Connections
+Install the LED boards by fitting the wires through the tube in the dome. We used hot glue to attach the LEDs to the dome (TODO is there something better?). The wires should be fairly tight.
 
+|:--|
+| ![The wiring as viewed from inside the dome.](../blob/master/images/dome/led-wiring-internal-two-color.jpg) |
+| An LED board installed, seen from inside the dome. This board was populated with UV and White LEDs, so it has three wires. |
+| The view of the installed LED above, from the outside of the dome. |
+| ![The wiring as viewed from outside the dome.](../blob/master/images/dome/led-wiring-external-two-color.jpg) |
 
-TODO (make this about the 8-pin connectors that go to the main board)
+## 4. Measure Wires and Build Connectors
+
+### Measure the Column Wires
+
+Start by labeling the columns to help stay organized. This is temporary, so taped paper with `C#` written on it will do. 
+
+![The 8 columns all labled](../blob/master/images/dome/dom-col-labeled.jpg)
+
+Write in the 
+
+### Measure the Ring Wires
+
+### Build the Connectors
+
+(TODO)
+
