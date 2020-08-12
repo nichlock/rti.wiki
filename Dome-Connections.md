@@ -1,9 +1,12 @@
-# (to do:)
-- [ ] Wiring concept, original system
-- [ ] Wiring concept, our system
-- [ ] Wiring details
+### Contents
 
-# LED Matrices and Our System
+- [About the Wiring Scheme](#About-the-Wiring-Scheme)
+- [How to Wire the Dome](#How-to-Wire-the-Dome)
+  - [Getting Parts](#getting-parts)
+
+---
+
+# About the Wiring Scheme
 
 If you're familiar with LED arrays, you can skip to [How to Wire the Dome](#how-to-wire-the-dome).
 
@@ -45,7 +48,7 @@ They say a bad picture is work a thousand words, so:
 Essentially, we are connecting the common cathode as the columns and the uncommon (seperate color) anodes along the rings. We wired it this way because connecting LEDs going up the columns requires more wire, so it needs fewer connections.
 
 
-## The Hardware
+## Getting Parts
 
 It is important to purchase the correct hardware, as the number of parts you'll need scales quickly. There are three important parts of the wiring:
 - The wire
