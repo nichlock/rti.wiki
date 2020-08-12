@@ -3,11 +3,11 @@
 - [About the Wiring Scheme](#About-the-Wiring-Scheme)
 - [How to Wire the Dome Matrix](#How-to-Wire-the-Dome-Matrix)
   - [Getting Parts](#getting-parts)
-- [The Process](The-Process)
-  - [1. Get Things Together](1-Get-Things-Together)
-  - [2. Solder Wires on LED Boards](2-Solder-Wires-on-LED-Boards)
-  - [3. Measure Wires and Build Connectors](3-Measure-Wires-and-Build-Connectors)
-  - [4. Install LED boards and Make Connections](4-Install-LED-boards-and-Make-Connections)
+- [The Process](#The-Process)
+  - [1. Get Things Together](#1-Get-Things-Together)
+  - [2. Solder Wires on LED Boards](#2-Solder-Wires-on-LED-Boards)
+  - [3. Measure Wires and Build Connectors](#3-Measure-Wires-and-Build-Connectors)
+  - [4. Install LED boards and Make Connections](#4-Install-LED-boards-and-Make-Connections)
 
 ---
 
