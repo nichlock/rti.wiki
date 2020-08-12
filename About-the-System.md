@@ -37,7 +37,7 @@ For our wiring, we chose to create a typical 3-color LED array, common in electr
 
 ## Software and GUI
 
-(See [further documentation](arduino-program))
+(See [further documentation](arduino-program), [GUI Guide](gui-guide))
 
 The code for this design was created with the goal of having an intuitive GUI for users who would be primarily non-technical. The capabilities of the code include:
 
