@@ -102,7 +102,7 @@ TODO: more
 
 Install the LED boards by fitting the wires through the tube in the dome. We used hot glue to attach the LEDs to the dome (TODO is there something better?). The wires should be fairly tight.
 
-[The wiring as viewed from inside the dome.](../blob/master/images/dome/led-wiring-internal-two-color.jpg)
+[The wiring as viewed from inside the dome.](https://github.com/nichlock/rti/blob/master/images/dome/led-wiring-internal-two-color.jpg)
 
 
 | An LED board installed, seen from inside the dome. This board was populated with UV and White LEDs, so it has three wires. |
