@@ -1,6 +1,6 @@
 # Overview
 
- ### [Introduction](Introduction)
+ ### [Home](Home)
 
  [Reflectance Transformation Imaging](reflectance-transformation-imaging)
 
