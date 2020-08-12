@@ -28,6 +28,6 @@
 
 [GUI Guide](gui-guide)
 
-#Credits
+# Credits
 
 [Credits](credits)
