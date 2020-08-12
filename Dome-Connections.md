@@ -1,14 +1,19 @@
 ### Contents
 
 - [About the Wiring Scheme](#About-the-Wiring-Scheme)
-- [How to Wire the Dome](#How-to-Wire-the-Dome)
+- [How to Wire the Dome Matrix](#How-to-Wire-the-Dome-Matrix)
   - [Getting Parts](#getting-parts)
+- [The Process](The-Process)
+  - [1. Get Things Together](1-Get-Things-Together)
+  - [2. Solder Wires on LED Boards](2-Solder-Wires-on-LED-Boards)
+  - [3. Measure Wires and Build Connectors](3-Measure-Wires-and-Build-Connectors)
+  - [4. Install LED boards and Make Connections](4-Install-LED-boards-and-Make-Connections)
 
 ---
 
 # About the Wiring Scheme
 
-If you're familiar with LED arrays, you can skip to [How to Wire the Dome](#how-to-wire-the-dome).
+If you're familiar with LED arrays, you can skip to [How to Wire the Dome](#how-to-wire-the-dome-Matrix).
 
 ## Common Matrices
 
@@ -35,7 +40,7 @@ When we plug that in our schematic we can't use three dimensions, so we flatten 
 
 ![An image of a three color matrix](https://github.com/nichlock/rti/blob/master/docs/matrix-three-color.JPG)
 
-# How to Wire the Dome
+# How to Wire the Dome Matrix
 
 Given the above schematic, we now need to wire a circular dome. This brings us back to the common design of RTI domes - 8 rings of 8 LEDs lends itself well to the 8x8 matrix, so we can just essentially "wrap" our matrix around the dome.
 
@@ -75,8 +80,23 @@ The splice connectors we used are wire taps, which allow one wire to pass throug
 
 In our design, the LED boards were attatched with tubes, which stuck out of the outside of the dome by a little over a centimeter. This worked perfectly well as a mounting mechanism, as the wires could just lay on the tubes. We also found that with how light weight our wires and splices were, we didn't need mounts anyway. You should consider this in your design, though, as the wires will pull out of any connector with enough force.
 
-## The Process
+# The Process
 
-Finally, this was our procedure for connecting the dome:
-1. All row and column wires were labeled and measured. The wires all had to go to a central place on the dome, where we would connect them, so make sure to account for that in you measurement. While measuring and labelling, we also crimped the wires into the connectors to keep them organized.
-2. Wires that connect to the LEDs are measured and cut. See more on the [LED board assembly](led-board#assembly) page.
+Finally, this was our procedure for connecting the dome.
+
+## 1. Get Things Together
+
+Start with the dome with all holes drilled and wiring tubes installed. The LED boards should be assembled, but not yet installed on the dome. You'll want the [connectors for the dome wiring](#building-connectors) and the [splice connectors](#Splice-Connectors).
+
+## 2. Solder Wires on LED Boards
+
+Wires that connect to the LEDs through the tubes are all cut at the predetermined length and soldered on the LED boards. See more on the [LED board assembly](led-board#assembly) page.
+
+## 3. Measure Wires and Build Connectors
+
+All row and column wires were labeled and measured against the dome. The wires all had to go to a central place on the dome, where we would connect them, so make sure to account for that in you measurement. While measuring and labeling, we also crimped the wires into the connectors to keep them organized.
+
+## 4. Install LED boards and Make Connections
+
+
+TODO (make this about the 8-pin connectors that go to the main board)
