@@ -21,7 +21,7 @@ TODO: image
 
 ### LED Board
 
-(See [Schematic](hardware/led-board/LEDBoard_SCHEMATIC.pdf), [further documentation](docs/led-board.md))
+(See [Schematic](../blob/master/hardware/led-board/LEDBoard_SCHEMATIC.pdf), [further documentation](docs/led-board.md))
 
 The three LEDs needed to be mounted on the dome on a board that would sink much of their heat. For this, I designed another circtuit board around the same size as the common [star shaped boards](https://www.adafruit.com/product/518), but capable of holding three LEDs in a common-anode configuration, just like 4-lead RGB LEDs. Electrically, this is very simple; the only challenges were in thermal considerations and creating a robust mounting and wiring design.
 
