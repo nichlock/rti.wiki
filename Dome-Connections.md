@@ -23,8 +23,9 @@ A comonality of RTI dome designs is to have 8 rings of 8 LEDs - and that's no co
 
 Take a look at this picture. Although it may not look like a grid, it's got the same concept - the LEDs, represented with the arrow symbols, are all connected to exactly one column and one row. The columns and rows cross in this picture but they aren't connected. By "activating" column 5 and row 6, the LED at the position (5, 6) will turn on.
 
-![Matrix schematic](https://github.com/nichlock/rti/blob/master/images/matrix/matrix-schem.jpg)
-(Original image credit to Arduino: https://www.arduino.cc/en/Tutorial/RowColumnScanning)
+| ![Matrix schematic](https://github.com/nichlock/rti/blob/master/images/matrix/matrix-schem.jpg) |
+| :--- |
+| (Original image credit to Arduino: https://www.arduino.cc/en/Tutorial/RowColumnScanning) |
 
 Something to note about these is that in the real world, we can activate multiple LEDs in this matrix either one column at a time or one row at a time. If we tried to activate two LEDs diagonal to each other, say (0, 0) and (1, 1), we would end up with (0, 1) and (1, 0) also lit up.
 
@@ -38,7 +39,7 @@ Before we look at the full array, have a look at what one 3-color LED looks like
 
 When we plug that in our schematic we can't use three dimensions, so we flatten it down. Looking at this image, notics that the only difference is that there are three LEDs for each LED before, and three additional corresponding columns.
 
-![An image of a three color matrix](https://github.com/nichlock/rti/blob/master/images/matrix/matrix-three-color.JPG)
+![An image of a three color matrix](https://github.com/nichlock/rti/blob/master/images/matrix/matrix-three-color.jpg)
 
 # How to Wire the Dome Matrix
 
@@ -51,7 +52,7 @@ They say a bad picture is work a thousand words, so:
 
 ### (TODO: **Fix this image to look better**)
 
-![A very bad despction of how we wrapped the connections around the dome](https://github.com/nichlock/rti/blob/master/images/matrix/matrix-three-color-no-label-warped.JPG)
+![A very bad despction of how we wrapped the connections around the dome](https://github.com/nichlock/rti/blob/master/images/matrix/matrix-three-color-no-label-warped.jpg)
 
 Essentially, we are connecting the common cathode as the columns and the uncommon (seperate color) anodes along the rings. We wired it this way because connecting LEDs going up the columns requires more wire, so it needs fewer connections.
 
