@@ -36,9 +36,9 @@ When we plug that in our schematic we can't use three dimensions, so we flatten 
 
 Given the above schematic, we now need to wire a circular dome. This brings us back to the common design of RTI domes - 8 rings of 8 LEDs lends itself well to the 8x8 matrix, so we can just essentially "wrap" our matrix around the dome.
 
-They say a bad picture is work a thousand words, so here goes:
+They say a bad picture is work a thousand words, so:
 
-(TODO: FIX THIS!)
+### (TODO: **Fix this image to look better**)
 
 ![A very bad despction of how we wrapped the connections around the dome](https://github.com/nichlock/rti/blob/master/docs/matrix-three-color-no-label-warped.JPG)
 
