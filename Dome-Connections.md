@@ -1,16 +1,13 @@
-# Wiring
-
-### (to do:)
+# (to do:)
 - [ ] Wiring concept, original system
 - [ ] Wiring concept, our system
 - [ ] Wiring details
 
-# Common RTI Systems vs Our System
+# LED Matrices and Our System
 
 If you're familiar with LED arrays, you can skip to [How to Wire the Dome](#how-to-wire-the-dome).
 
-## Common Matrixes
-
+## Common Matrices
 
 When creating an array of LEDs, the common choice is to create a matrix of LEDs. This matrix allows us to control lots of LEDs with few control lines, meaning less hardware is needed to connect and drive the matrix. Matrixes are represneted in reactangular configurations, but they can take any shape needed, and in our case, that shape is of circular rings that climb up a semi-sphere.
 
