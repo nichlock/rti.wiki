@@ -13,7 +13,7 @@ In addition, we had to wire the dome for all 192 LEDs with wiring that was modif
 
 ### Driver Board
 
-(See [Schematic](hardware/arduino-sheild/MEGA_shield_SCHEMATIC.pdf), [further documentation](docs/driver-board.md))
+(See [Schematic](hardware/arduino-sheild/MEGA_shield_SCHEMATIC.pdf), [further documentation](Main-Board))
 
 Since not all LED colors will operate at similar amperages, we needed three constant-current drivers on one board. Beyond that, we wanted robust connectors that would handle the maximum voltages and currents our system might see, and isolated camera triggers. For all these needs, we created a custom driver board. This driver board was implemented as a shield for an Arduino Mega.
 
