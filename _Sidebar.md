@@ -8,11 +8,11 @@
 
 # Build Details
 
-## Construction
+### Construction
 
 [Dome](Dome-Construction)
 
-## Electrical
+### Electrical
 
 [Main Circuit Board](Main-Board)
 
@@ -20,7 +20,7 @@
 
 [Dome Connections](Dome-Connections)
 
-## Program
+### Program
 
 [Arduino Program](Arduino-Program)
 
