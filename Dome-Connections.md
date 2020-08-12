@@ -1,6 +1,6 @@
 # Wiring
 
-###(to do:)
+### (to do:)
 - [ ] Wiring concept, original system
 - [ ] Wiring concept, our system
 - [ ] Wiring details
