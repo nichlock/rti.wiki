@@ -7,7 +7,7 @@
   - [1. Get Things Together](#1-Get-Things-Together)
   - [2. Solder Wires on LED Boards](#2-Solder-Wires-on-LED-Boards)
   - [3. Install LED Boards](#3-Install-LED-Boards)
-  - [4. Measure Wires and Build Connectors](#4-Measure-Wires-and-Build-Connectors)
+  - [4. Measure and Cut Wires and Build Connectors](#4-Measure-and-Cut-Wires-and-Build-Connectors)
 
 ---
 
@@ -103,22 +103,21 @@ TODO: more
 
 Install the LED boards by fitting the wires through the tube in the dome. We used hot glue to attach the LEDs to the dome (TODO is there something better?). The wires should be fairly tight.
 
-| Images | |
-| :--- | :--- |
 | ![The wiring as viewed from inside the dome.](https://github.com/nichlock/rti/blob/master/images/dome/led-wiring-internal-two-color.jpg) | ![The wiring as viewed from outside the dome.](https://github.com/nichlock/rti/blob/master/images/dome/led-wiring-external-two-color.jpg) |
+| :--- | :--- |
 | An LED board installed, seen from inside the dome. This board was populated with UV and White LEDs, so it has three wires. | The view of the installed LED from the outside the dome. |
 
-## 4. Measure Wires and Build Connectors
+## 4. Measure and Cut Wires and Build Connectors
 
 ### Label Columns
 
 Start by labeling the columns to help stay organized. This is temporary, so taped paper with the number written on it will do. 
 
-![The 8 columns all labled](../blob/master/images/dome/dom-col-labeled.jpg)
+![The 8 columns all labled](https://github.com/nichlock/rti/blob/master/images/dome/dom-col-labeled.jpg)
 
-### Measure the Column Wires
+### Measure and Cut the Column Wires
 
-Unspool a length of wire, without cutting it, and [install the 9 cable splices](#Installing-Cable-Splices). Connect the end of the wire to the topmost LED on C1. To use the splice connector, simply insert the wires fully and clamp down the metal plate so that it goes flush with the plastic, then close the plastic clip. Make sure the wires won't just fall out by tugging on them with low force (too much force will pull the wire out by stripping it). 
+Unspool a length of wire, without cutting it, and [install the 9 cable splices](#Installing-Cable-Splices). Connect the end of the wire to the topmost LED on the first column. To use the splice connector, simply insert the wires fully and clamp down the metal plate so that it goes flush with the plastic, then close the plastic clip. Make sure the wires won't just fall out by tugging on them with low force (too much force will pull the wire out by stripping it). 
 
 Connect the wire down the column to every LED on that column. When done, let the wire go to the bottom of the dome, and, with a large bending radius, bend the wire along the lip of the dome. Run the wire along the bottom of the dome until you get to where you want the connector. Give the wire an extra `4in/10cm`, and cut it.
 
@@ -132,7 +131,7 @@ Crimp the wire and insert the pin into the connector. See [Building the Connecto
 
 Repeat for all eight columns.
 
-### Measure the Ring Wires
+### Measure and Cut the Ring Wires
 
 You'll need a set of 8 wires going around the dome for each fully populated color. Even if you don't need to populate all columns, it may be worth it to measure the wire and coil it up at the base of the connector if you plan on adding it later. Start with a color you don't plan on adding more of, though, since that set of wires will then be beneath all others.
 
