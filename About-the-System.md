@@ -1,14 +1,14 @@
-# Our Work
+# Our Solution
 
 Many solutions exist for the latter design, but very few are affordable and capable of multicolor imaging, which can be helpful for materials transparent in the visible spectrum (we used ultraviolet, white, and infrared). This [Hackaday article](https://hackaday.io/project/11951-affordable-reflectance-transformation-imaging-dome) documents the project we used as a starting point for our design.
 
-This repository contains our implmentation of that design, including:
+This repository contains our implementation of that design, including:
 1. A custom designed Arduino Mega shield with all the electronics from the original design, plus optically isolated camera shutter triggers.
 2. Another custom circuit board which holds all three colors of LEDs in a smaller area than if we had three seperate boards, allowing for a more compact dome.
 3. The program to control the above shield with a serial or GUI control interface
 4. The GUI within the above program, which enables easy control over the whole system. Contains options for different patterns, speeds, LED configurations, camera shutter controls, and general settings.
 
-# About the System
+# Our Work
 
 Our device is comprised of three major parts: the dome's physical construction, the driver and LED boards, and the code/GUI.
 ## Construction
@@ -44,7 +44,7 @@ These board were not designed for long-term use, and will get very hot after a l
 
 For our wiring, we chose to create a typical 3-color LED array, common in electronics in the form of RGB arrays (LED displays typically use these). While there are other configurations with lesser hardware requirements, they get extremely complex in wiring and driving, making maintenance more difficult.
 
-## Code and GUI
+## Software and GUI
 
 (See [further documentation](docs/code.md))
 
