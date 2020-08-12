@@ -147,5 +147,5 @@ TODO: this should cover using the cable splices, and how to install them when st
 
 ### Building the Connectors
 
-TODO: Should describe striping, crimping, and inserting wire into the 8-pin molex connectors.
+TODO: Should describe striping, crimping, and inserting wire into the 8-pin connectors.
 
