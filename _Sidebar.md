@@ -4,22 +4,26 @@
 
  [Reflectance Transformation Imaging](reflectance-transformation-imaging)
 
-[Our Work](Our-Work)
+[About the System](Our-Work)
 
 # Build Details
 
 ## Construction
 
-[Dome Construction](Dome Construction)
+[Dome](Dome-Construction)
 
 ## Electrical
 
-[Main Board](Main Board)
+[Main Circuit Board](Main-Board)
 
-[LED Board](LED Board)
+[LED Circuit Board](LED-Board)
 
-[Dome Connections](Dome Connections)
+[Dome Wiring](Dome-Connections)
 
 ## Program
 
-[Arduino Program](Arduino Program)
+[Arduino Program](Arduino-Program)
+
+# Using the System
+
+[GUI Guide](gui-guide)
