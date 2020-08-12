@@ -1,6 +1,6 @@
 # TODO: Intro about RTIs
 
-# Open Source RTI
+# Our Open Source RTI
 
 Many solutions exist for Reflectance Transformation Imagers, but very few designs are affordable and capable of multicolor imaging, which is important for materials transparent in the visible spectrum. This [Hackaday article](https://hackaday.io/project/11951-affordable-reflectance-transformation-imaging-dome) documents the project we used as a starting point for our design.
 
