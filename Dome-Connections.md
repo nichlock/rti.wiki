@@ -79,3 +79,4 @@ In our design, the LED boards were attatched with tubes, which stuck out of the 
 
 Finally, this was our procedure for connecting the dome:
 1. All row and column wires were labeled and measured. The wires all had to go to a central place on the dome, where we would connect them, so make sure to account for that in you measurement. While measuring and labelling, we also crimped the wires into the connectors to keep them organized.
+2. Wires that connect to the LEDs are measured and cut. See more on the [LED board assembly](led-board#assembly) page.
