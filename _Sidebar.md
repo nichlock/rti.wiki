@@ -22,7 +22,7 @@
 
 [Dome Connections](Dome-Connections)
 
-### Program
+### Code
 
 [Arduino Program](Arduino-Program)
 
