@@ -1,9 +1,9 @@
 
 ### Contents
 - [Hardware](#Hardware)
-- [Driver Board](#Driver-Board)
-- [LED Board](#LED-Board)
-- [Wiring](#Wiring)
+  - [Driver Board](#Driver-Board)
+  - [LED Board](#LED-Board)
+  - [Wiring](#Wiring)
 - [Software and GUI](#Software-and-GUI)
 
 ---
