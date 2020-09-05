@@ -8,10 +8,6 @@
 
 # Build Details
 
-### Construction
-
-[Dome](Dome-Construction)
-
 ### Electrical
 
 [Main Circuit Board](Main-Board)
