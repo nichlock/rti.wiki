@@ -9,7 +9,3 @@
 # Build Details
 
 [Dome Connections](Dome-Connections)
-
-### Code
-
-[Arduino Program](Arduino-Program)
